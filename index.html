@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patryk | Vibe coding</title>
+  <style>
+    :root {
+      --tlo: #0e1116;
+      --karta: #171b22;
+      --ramka: #272d38;
+      --tekst: #e8eaed;
+      --przygaszony: #9aa3b2;
+      --akcent: #7ee7a8;
+      --fiolet: #b7a4ff;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--tlo);
+      color: var(--tekst);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      padding: 0 16px;
+    }
+
+    main { max-width: 680px; margin: 0 auto; padding: 72px 0 40px; }
+
+    .powitanie { font-family: var(--mono); color: var(--akcent); font-size: 0.95rem; }
+
+    h1 { font-size: clamp(2.2rem, 8vw, 3.6rem); line-height: 1.15; margin: 12px 0 16px; }
+
+    h1 span { color: var(--akcent); }
+
+    .opis { color: var(--przygaszony); font-size: 1.15rem; }
+
+    section { margin-top: 56px; }
+
+    h2 { font-size: 1.3rem; margin-bottom: 16px; }
+
+    .karta {
+      background: var(--karta);
+      border: 1px solid var(--ramka);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .karta + .karta { margin-top: 12px; }
+
+    .karta h3 { font-size: 1rem; color: var(--fiolet); }
+
+    .karta p { color: var(--przygaszony); }
+
+    pre {
+      font-family: var(--mono);
+      font-size: 0.9rem;
+      overflow-x: auto;
+    }
+
+    .slowo { color: var(--fiolet); }
+    .napis { color: var(--akcent); }
+
+    .kursor {
+      display: inline-block;
+      width: 8px;
+      height: 1.1em;
+      background: var(--akcent);
+      vertical-align: text-bottom;
+      animation: mruganie 1.2s steps(1) infinite;
+    }
+
+    @keyframes mruganie { 50% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .kursor { animation: none; }
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--ramka);
+      color: var(--przygaszony);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="powitanie">&gt; cześć, tu</p>
+      <h1>Patryk.<br>Będę robić <span>wielkie rzeczy</span>.</h1>
+      <p class="opis">Uczę się vibe codingu na mentoringu: opisuję pomysł zwykłymi słowami, a razem z AI zamieniam go w działający projekt.</p>
+    </header>
+
+    <section>
+      <h2>Czym się teraz zajmuję</h2>
+      <div class="karta">
+        <h3>Mentoring z vibe codingu</h3>
+        <p>Biorę udział w szkoleniu, a właściwie w mentoringu, i poznaję tworzenie rzeczy w kodzie z pomocą sztucznej inteligencji.</p>
+      </div>
+      <div class="karta">
+        <h3>Praktyka od pierwszego dnia</h3>
+        <p>Ta strona to jeden z moich pierwszych kroków. Prosta, ale moja.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mój plan</h2>
+      <div class="karta">
+<pre><span class="slowo">const</span> patryk = {
+  teraz: <span class="napis">"uczę się"</span>,
+  potem: <span class="napis">"buduję"</span>,
+  cel:   <span class="napis">"wielkie rzeczy"</span>
+};<span class="kursor"></span></pre>
+      </div>
+    </section>
+
+    <footer>Patryk · wizytówka z vibe codingu · 2026</footer>
+  </main>
+</body>
+</html>
